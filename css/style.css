@@ -1877,3 +1877,488 @@ html {
 
 
 
+
+/* =========================================================
+   АРХІТЕКТУРНИЙ РОЗДІЛ: СОБОР СВЯТОГО ПЕТРА (ТРАВЕРТИН І ТИБР)
+   ========================================================= */
+
+.san-pietro-bg {
+    background-color: #111b2e;
+    /* Перехід від римського неба над куполом до вечірнього Тибру + легка сітка кам'яної кладки */
+    background-image:
+        linear-gradient(rgba(214, 184, 132, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(214, 184, 132, 0.04) 1px, transparent 1px),
+        linear-gradient(180deg, #162a4a 0%, #1d2b44 38%, #151e30 75%, #0c1322 100%);
+    background-size: 90px 45px, 90px 45px, 100% 100%;
+    color: #f3ece0;
+}
+
+.arch-header {
+    border-bottom: 2px solid rgba(212, 175, 55, 0.35);
+    padding-bottom: 18px;
+}
+
+.arch-kicker {
+    display: inline-block;
+    font-size: 0.78rem;
+    letter-spacing: 0.25em;
+    color: #d9b675;
+    margin-bottom: 8px;
+    padding: 4px 14px;
+    border: 1px solid rgba(217, 182, 117, 0.45);
+    background: rgba(17, 27, 46, 0.65);
+}
+
+/* Основна плита травертину */
+.travertine-slab {
+    background: linear-gradient(145deg, #f6efe2 0%, #ece0cb 100%);
+    color: #2b241d;
+    border: 1px solid #c9b594;
+    border-top: 6px solid #b88c46;
+    border-radius: 3px;
+    padding: 36px 40px;
+    box-shadow:
+        0 18px 40px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.travertine-slab h2 {
+    color: #3a2b1c;
+    letter-spacing: 0.08em;
+    border-bottom: 1px solid rgba(184, 140, 70, 0.4);
+    padding-bottom: 8px;
+    margin-top: 10px;
+}
+
+/* Кам'яна рамка для вбудованих фото */
+.stone-photo {
+    border: 4px solid #dfd1b8;
+    outline: 1px solid #b89e74;
+    box-shadow: 0 8px 20px rgba(43, 36, 29, 0.25);
+    border-radius: 2px;
+}
+
+.right-float {
+    float: right;
+    margin: 6px 0 18px 26px;
+    max-width: 310px;
+}
+
+/* Цитата Гете з ритмом колон зліва */
+.colonnade-quote {
+    margin: 22px 0;
+    padding: 18px 24px 18px 28px;
+    background: rgba(255, 251, 243, 0.75);
+    border-left: 5px double #a67c37;
+    box-shadow: inset 4px 0 0 rgba(166, 124, 55, 0.18);
+    font-style: italic;
+    font-size: 1.08em;
+    line-height: 1.75;
+    color: #3d2f20;
+}
+
+/* Цеглинки-блоки архітектурних стилів (кладка зі зміщенням) */
+.brick-wall-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin: 26px 0;
+    clear: both;
+}
+
+.style-brick {
+    position: relative;
+    background: linear-gradient(180deg, #faf4e8 0%, #e7d7bc 100%);
+    border: 1px solid #bca47d;
+    border-bottom: 4px solid #9e835a;
+    border-right: 3px solid #aa8f66;
+    border-radius: 2px;
+    padding: 16px 18px 16px 46px;
+    box-shadow:
+        0 4px 10px rgba(58, 43, 28, 0.12),
+        inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.style-brick.brick-offset {
+    transform: translateX(10px);
+}
+
+.style-brick:hover {
+    transform: translateY(-3px);
+    border-bottom-color: #c5963e;
+    box-shadow: 0 8px 18px rgba(58, 43, 28, 0.2);
+}
+
+.style-brick.brick-offset:hover {
+    transform: translate(10px, -3px);
+}
+
+.style-brick p {
+    margin: 0;
+    font-size: 0.96em;
+    line-height: 1.45;
+    color: #2f251b;
+}
+
+.brick-tag {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: #8f6829;
+    border-right: 1px solid rgba(143, 104, 41, 0.35);
+    padding-right: 10px;
+}
+
+.arch-emphasis {
+    text-align: center;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    color: #6b4e23;
+    font-size: 1.1em;
+    margin: 20px 0;
+}
+
+/* Центральний кам'яний банер */
+.stone-banner-quote {
+    margin: 24px 0;
+    padding: 18px 24px;
+    text-align: center;
+    background: #232d42;
+    color: #f4e6cc;
+    border-top: 2px solid #d4af37;
+    border-bottom: 2px solid #d4af37;
+    box-shadow: 0 6px 16px rgba(17, 27, 46, 0.25);
+}
+
+.stone-banner-quote p {
+    margin: 5px 0;
+    font-size: 1.05em;
+}
+
+.stone-banner-quote em {
+    color: #f0ca78;
+}
+
+/* Розділювач: кам'яна кладка + золоті тессери мозаїки */
+.masonry-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    margin: 34px 0;
+    clear: both;
+}
+
+.masonry-divider .m-brick {
+    display: block;
+    height: 9px;
+    width: 44px;
+    background: linear-gradient(180deg, #d7c3a1, #b39972);
+    border: 1px solid #967c56;
+    border-radius: 1px;
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+
+.masonry-divider .m-wide {
+    width: 96px;
+}
+
+.masonry-divider .m-gold {
+    width: 12px;
+    height: 12px;
+    background: linear-gradient(135deg, #f7df94 0%, #c8942d 60%, #8c5e14 100%);
+    border-color: #8c5e14;
+    transform: rotate(45deg);
+    margin: 0 4px;
+}
+
+/* Диптих: дві енергії місця */
+.energies-diptych {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin: 22px 0;
+}
+
+.energy-slab {
+    padding: 20px 22px;
+    border-radius: 2px;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+}
+
+.energy-slab p {
+    margin: 8px 0 0;
+    font-size: 0.96em;
+    line-height: 1.55;
+}
+
+.slab-label {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+    padding-bottom: 4px;
+    border-bottom: 1px solid currentColor;
+}
+
+.energy-dark {
+    background: linear-gradient(145deg, #2d2324 0%, #1c1618 100%);
+    color: #e9ddd5;
+    border-left: 4px solid #9e4738;
+}
+
+.energy-dark .slab-label {
+    color: #e28b79;
+}
+
+.energy-light {
+    background: linear-gradient(145deg, #fffaf0 0%, #f1e3c6 100%);
+    color: #2d241b;
+    border-left: 4px solid #c99a3b;
+}
+
+.energy-light .slab-label {
+    color: #9b6f1e;
+}
+
+/* Римський фриз із цифрами масштабу */
+.scale-frieze {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+    margin: 28px 0;
+    background: #8c7350;
+    border: 3px solid #8c7350;
+    box-shadow: 0 8px 20px rgba(43, 36, 29, 0.22);
+    clear: both;
+}
+
+.frieze-block {
+    background: linear-gradient(180deg, #212e47 0%, #152035 100%);
+    padding: 20px 12px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.frieze-number {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #f0ca78;
+    letter-spacing: 0.04em;
+}
+
+.frieze-caption {
+    font-size: 0.82rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #d5dbe6;
+    margin-top: 6px;
+}
+
+/* Блок мозаїчної майстерні */
+.mosaic-callout {
+    margin: 26px 0;
+    padding: 20px 24px;
+    background: #fcf7ec;
+    border: 2px solid #c59b47;
+    /* Ефект дрібної мозаїчної кромки по лівому краю */
+    border-left: 10px solid #c59b47;
+    box-shadow: inset 4px 0 0 #232d42;
+}
+
+.mosaic-callout p:last-child {
+    margin-bottom: 0;
+}
+
+/* Блок «Синдром Собору Святого Петра» зі шкалою висоти */
+.syndrome-box {
+    display: flex;
+    gap: 18px;
+    margin-top: 22px;
+    padding: 18px 22px;
+    background: rgba(35, 45, 66, 0.06);
+    border: 1px dashed #9d845e;
+    border-radius: 3px;
+}
+
+.syndrome-scale {
+    writing-mode: vertical-rl;
+    transform: rotate(180deg);
+    text-align: center;
+    font-weight: 700;
+    font-size: 0.82rem;
+    letter-spacing: 0.16em;
+    color: #8f6829;
+    border-left: 2px solid #c59b47;
+    padding-left: 8px;
+    flex-shrink: 0;
+}
+
+.syndrome-content p {
+    margin: 0;
+}
+
+/* Арочна вітрина для вечірньої панорами */
+.arch-spotlight .section-title {
+    color: #f2dfb8;
+    letter-spacing: 0.05em;
+}
+
+.arch-frame {
+    padding: 14px;
+    background: linear-gradient(145deg, #c9b088 0%, #8a7250 100%);
+    border-radius: 180px 180px 6px 6px;
+    overflow: hidden;
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.6),
+        inset 0 0 0 3px #f3e4c7;
+}
+
+.arch-frame .spotlight-image {
+    display: block;
+    width: 100%;
+    border-radius: 168px 168px 3px 3px;
+}
+
+/* Фінальний блок про Ремо Джадзотто — архівний пергамент */
+.parchment-score-box {
+    position: relative;
+    margin: 40px 0;
+    padding: 36px 40px;
+    background: linear-gradient(160deg, #f4e8d1 0%, #e4d1af 100%);
+    color: #2b2117;
+    border: 1px solid #b89865;
+    border-radius: 2px;
+    box-shadow:
+        0 16px 35px rgba(0, 0, 0, 0.45),
+        inset 0 0 40px rgba(139, 98, 42, 0.15);
+}
+
+.archival-stamp {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.2em;
+    color: #7c5620;
+    border: 1px solid rgba(124, 86, 32, 0.5);
+    padding: 4px 12px;
+    margin-bottom: 16px;
+}
+
+.gold-highlight {
+    background: rgba(212, 175, 55, 0.25);
+    padding: 1px 6px;
+    border-bottom: 1px solid #b58428;
+    font-weight: 700;
+}
+
+.cathedral-pair-list {
+    list-style: none;
+    padding: 16px 0 0;
+    margin: 22px 0 0;
+    border-top: 1px solid rgba(124, 86, 32, 0.35);
+}
+
+.cathedral-pair-list li {
+    position: relative;
+    padding-left: 22px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    font-size: 1.05em;
+}
+
+.cathedral-pair-list li::before {
+    content: "◆";
+    position: absolute;
+    left: 0;
+    color: #b58428;
+}
+
+/* Плеєр у стилі колонади */
+.arch-player {
+    background: linear-gradient(180deg, rgba(24, 36, 58, 0.95), rgba(13, 20, 35, 0.98));
+    border: 1px solid rgba(212, 175, 55, 0.4);
+    border-top: 4px solid #d4af37;
+    color: #f3eadb;
+}
+
+.colonnade-bars {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+.colonnade-bars span {
+    display: block;
+    width: 6px;
+    height: 24px;
+    background: linear-gradient(180deg, #f3d488 0%, #9f752b 100%);
+    border-radius: 2px;
+    opacity: 0.85;
+}
+
+.colonnade-bars span:nth-child(odd) {
+    height: 16px;
+    margin-top: 4px;
+    opacity: 0.55;
+}
+
+/* Адаптація під мобільні екрани */
+@media (max-width: 768px) {
+    .travertine-slab,
+    .parchment-score-box {
+        padding: 22px 18px;
+    }
+
+    .right-float {
+        float: none;
+        display: block;
+        margin: 0 auto 20px;
+        max-width: 100%;
+    }
+
+    .brick-wall-grid,
+    .energies-diptych,
+    .scale-frieze {
+        grid-template-columns: 1fr;
+    }
+
+    .style-brick.brick-offset,
+    .style-brick.brick-offset:hover {
+        transform: none;
+    }
+
+    .arch-frame {
+        border-radius: 100px 100px 6px 6px;
+        padding: 8px;
+    }
+
+    .arch-frame .spotlight-image {
+        border-radius: 94px 94px 3px 3px;
+    }
+
+    .syndrome-box {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .syndrome-scale {
+        writing-mode: horizontal-tb;
+        transform: none;
+        border-left: none;
+        border-bottom: 2px solid #c59b47;
+        padding: 0 0 6px;
+        text-align: left;
+    }
+}
+
+
+
+
