@@ -2362,3 +2362,181 @@ html {
 
 
 
+/* =========================================================
+   ТЕМА: СОБОР ПАРИЗЬКОЇ БОГОМАТЕРІ (ГОТИКА, ВАПНЯК І ВІТРАЖ)
+   ========================================================= */
+
+.notre-dame-bg {
+    background-color: #12111d;
+    /* Вечірній Париж: глибокий сапфірово-фіолетовий градієнт + сітка готичної кладки */
+    background-image:
+        linear-gradient(rgba(196, 174, 214, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(196, 174, 214, 0.04) 1px, transparent 1px),
+        linear-gradient(180deg, #1b172b 0%, #23182d 40%, #161524 78%, #0d0d16 100%);
+    background-size: 90px 45px, 90px 45px, 100% 100%;
+    color: #efeae6;
+}
+
+.notre-dame-bg .arch-header {
+    border-bottom-color: rgba(168, 50, 78, 0.55);
+}
+
+.notre-dame-bg .arch-kicker {
+    color: #e4c187;
+    border-color: rgba(186, 62, 92, 0.6);
+    background: rgba(27, 23, 43, 0.75);
+}
+
+/* Прохолодний паризький вапняк замість теплого травертину */
+.notre-dame-bg .travertine-slab {
+    background: linear-gradient(145deg, #f3f0eb 0%, #e4dfd7 100%);
+    color: #242026;
+    border-color: #bbb3aa;
+    border-top: 6px solid #8c263e;
+}
+
+.notre-dame-bg .travertine-slab h2 {
+    color: #2d1f2b;
+    border-bottom-color: rgba(140, 38, 62, 0.35);
+}
+
+.notre-dame-bg .stone-photo {
+    border-color: #d4cdc4;
+    outline-color: #9e9389;
+}
+
+/* Блок-виноска «економічний центр» з витражним рубіном */
+.notre-dame-bg .mosaic-callout {
+    background: #faf7f4;
+    border-color: #8c263e;
+    border-left-color: #8c263e;
+    box-shadow: inset 4px 0 0 #26203a;
+}
+
+/* Цеглинки-блоки руйнування: темний готичний камінь */
+.notre-dame-bg .style-brick {
+    background: linear-gradient(180deg, #ede9e4 0%, #dcd5cd 100%);
+    border-color: #a89f96;
+    border-bottom-color: #7a263a;
+    border-right-color: #8f847b;
+}
+
+.notre-dame-bg .style-brick:hover {
+    border-bottom-color: #b53251;
+}
+
+.notre-dame-bg .brick-tag {
+    color: #8c263e;
+    border-right-color: rgba(140, 38, 62, 0.35);
+}
+
+.notre-dame-bg .arch-emphasis {
+    color: #7c2237;
+}
+
+/* Центральний банер «Іронія долі» */
+.notre-dame-bg .stone-banner-quote {
+    background: linear-gradient(135deg, #21192e 0%, #2f1826 100%);
+    border-top-color: #a8324e;
+    border-bottom-color: #a8324e;
+}
+
+.notre-dame-bg .stone-banner-quote em {
+    color: #f0c982;
+}
+
+/* Розділювач: сірий вапняк + вітражний рубіновий ромб */
+.notre-dame-bg .masonry-divider .m-brick {
+    background: linear-gradient(180deg, #cbc4bc, #9c948c);
+    border-color: #7d756e;
+}
+
+.notre-dame-bg .masonry-divider .m-gold {
+    background: linear-gradient(135deg, #d95271 0%, #8c203a 60%, #4e0f1f 100%);
+    border-color: #5e1326;
+}
+
+/* Диптих сплаву дзвонів (бронза монет + золото каблучок) */
+.notre-dame-bg .energy-dark {
+    background: linear-gradient(145deg, #25222d 0%, #18151f 100%);
+    border-left-color: #a87b43;
+}
+
+.notre-dame-bg .energy-dark .slab-label {
+    color: #dfb273;
+}
+
+.notre-dame-bg .energy-light {
+    background: linear-gradient(145deg, #fbf7f2 0%, #ebe1d6 100%);
+    border-left-color: #8c263e;
+}
+
+.notre-dame-bg .energy-light .slab-label {
+    color: #8c263e;
+}
+
+/* Готичний фриз дат */
+.notre-dame-bg .scale-frieze {
+    background: #6b2234;
+    border-color: #6b2234;
+}
+
+.notre-dame-bg .frieze-block {
+    background: linear-gradient(180deg, #1d192c 0%, #141120 100%);
+}
+
+.notre-dame-bg .frieze-number {
+    color: #eac47e;
+}
+
+/* Витягнута готична арка на головному фото */
+.notre-dame-bg .arch-frame {
+    background: linear-gradient(145deg, #8b8288 0%, #4b3d4a 100%);
+    border-radius: 230px 230px 6px 6px;
+    box-shadow:
+        0 20px 45px rgba(0, 0, 0, 0.65),
+        inset 0 0 0 3px #d9c7b2;
+}
+
+.notre-dame-bg .arch-frame .spotlight-image {
+    border-radius: 218px 218px 3px 3px;
+}
+
+/* Фінальний пергамент (Пікассо + мюзикл) */
+.notre-dame-bg .parchment-score-box {
+    background: linear-gradient(160deg, #f1ebe3 0%, #dfd4c7 100%);
+    border-color: #9e8d84;
+    overflow: hidden; /* щоб обтікання фото Пікассо не вилазило за рамку */
+}
+
+.notre-dame-bg .archival-stamp {
+    color: #7c2237;
+    border-color: rgba(124, 34, 55, 0.45);
+}
+
+.notre-dame-bg .gold-highlight {
+    background: rgba(140, 38, 62, 0.14);
+    border-bottom-color: #8c263e;
+    color: #4f1322;
+}
+
+.notre-dame-bg .cathedral-pair-list li::before {
+    color: #8c263e;
+}
+
+/* Плеєр у готичній палітрі */
+.notre-dame-bg .arch-player {
+    background: linear-gradient(180deg, rgba(31, 24, 46, 0.96), rgba(16, 14, 26, 0.98));
+    border-color: rgba(168, 50, 78, 0.5);
+    border-top-color: #b53654;
+}
+
+.notre-dame-bg .colonnade-bars span {
+    background: linear-gradient(180deg, #e8bf7b 0%, #8c263e 100%);
+}
+
+
+
+
+
+
