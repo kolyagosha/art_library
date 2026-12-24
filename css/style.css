@@ -2537,6 +2537,206 @@ html {
 
 
 
+/* =========================================================
+   ТЕМА: РУАНСЬКИЙ СОБОР (СТИХІЯ СВІТЛА: ТУМАН, ТРОЯНДА Й БЛАКИТЬ)
+   ========================================================= */
+
+.rouen-bg {
+    background-color: #161d2b;
+    /* Градієнт картин Моне: від ранкового блакитного туману через припилену троянду до сутінків */
+    background-image:
+        linear-gradient(rgba(182, 206, 232, 0.05) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(182, 206, 232, 0.05) 1px, transparent 1px),
+        linear-gradient(180deg, #273b56 0%, #3a3d58 36%, #2c354b 72%, #141b29 100%);
+    background-size: 90px 45px, 90px 45px, 100% 100%;
+    color: #edf1f7;
+}
+
+.rouen-bg .arch-header {
+    border-bottom-color: rgba(154, 189, 224, 0.4);
+}
+
+.rouen-bg .arch-kicker {
+    color: #e9c9b8;
+    border-color: rgba(217, 173, 159, 0.5);
+    background: rgba(31, 46, 68, 0.7);
+}
+
+/* Повітряна світла кам'яна плита (сіро-перламутровий камінь у вранішньому світлі) */
+.rouen-bg .travertine-slab {
+    background: linear-gradient(145deg, #f5f6f8 0%, #e9ebf0 55%, #ede6e8 100%);
+    color: #262b36;
+    border-color: #c5ccd8;
+    border-top: 6px solid #5d82ab;
+}
+
+.rouen-bg .travertine-slab h2 {
+    color: #2c3e57;
+    border-bottom-color: rgba(93, 130, 171, 0.35);
+}
+
+.rouen-bg .stone-photo {
+    border-color: #dbe0e8;
+    outline-color: #9baac0;
+}
+
+/* Цитата «погляд Бога» */
+.rouen-bg .colonnade-quote {
+    background: rgba(244, 248, 253, 0.85);
+    border-left-color: #5d82ab;
+    box-shadow: inset 4px 0 0 rgba(196, 138, 152, 0.25);
+    color: #2b384d;
+}
+
+/* Виноска про Річарда Левове серце */
+.rouen-bg .mosaic-callout {
+    background: #f9f6f7;
+    border-color: #b78592;
+    border-left-color: #b78592;
+    box-shadow: inset 4px 0 0 #3c5778;
+}
+
+/* Розділювач: сіро-блакитний камінь + опаловий вітражний ромб */
+.rouen-bg .masonry-divider .m-brick {
+    background: linear-gradient(180deg, #cfd6e2, #9faabc);
+    border-color: #828ea3;
+}
+
+.rouen-bg .masonry-divider .m-gold {
+    background: linear-gradient(135deg, #f2c9b8 0%, #c8869a 50%, #5b84b1 100%);
+    border-color: #5b84b1;
+}
+
+/* Фриз 151 м · 51 м · 800 років */
+.rouen-bg .scale-frieze {
+    background: #6c84a3;
+    border-color: #6c84a3;
+}
+
+.rouen-bg .frieze-block {
+    background: linear-gradient(180deg, #24344d 0%, #192436 100%);
+}
+
+.rouen-bg .frieze-number {
+    color: #f3d29e;
+}
+
+/* 5 цеглинок-варіацій Моне: кожен блок зі своїм світлом */
+.rouen-bg .rouen-palette-grid .style-brick.brick-wide {
+    grid-column: 1 / -1;
+    max-width: 72%;
+    margin: 0 auto;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.rouen-bg .style-brick.light-sun {
+    background: linear-gradient(180deg, #fdf6e3 0%, #f5dfb2 100%);
+    border-color: #d6b472;
+    border-bottom-color: #c89337;
+    border-right-color: #cfa457;
+}
+.rouen-bg .style-brick.light-sun .brick-tag { color: #a6721c; }
+
+.rouen-bg .style-brick.light-rose {
+    background: linear-gradient(180deg, #f7eff2 0%, #e7d5dc 100%);
+    border-color: #c7aab5;
+    border-bottom-color: #ad6f83;
+    border-right-color: #bd8e9d;
+}
+.rouen-bg .style-brick.light-rose .brick-tag { color: #8f4e63; }
+
+.rouen-bg .style-brick.light-fog {
+    background: linear-gradient(180deg, #f2f4f7 0%, #dce2ea 100%);
+    border-color: #b4bfcd;
+    border-bottom-color: #7c8da3;
+    border-right-color: #9ba9bc;
+}
+.rouen-bg .style-brick.light-fog .brick-tag { color: #56687f; }
+
+.rouen-bg .style-brick.light-noon {
+    background: linear-gradient(180deg, #fffcf2 0%, #f1e6cc 100%);
+    border-color: #d3c29c;
+    border-bottom-color: #b5975c;
+    border-right-color: #c5ad7c;
+}
+.rouen-bg .style-brick.light-noon .brick-tag { color: #8c6e32; }
+
+.rouen-bg .style-brick.light-blue {
+    background: linear-gradient(180deg, #eef5fc 0%, #d1e3f5 100%);
+    border-color: #9dbce0;
+    border-bottom-color: #4f7eb3;
+    border-right-color: #7ba1cc;
+}
+.rouen-bg .style-brick.light-blue .brick-tag { color: #365f8f; }
+
+/* Центральний банер «IV вимір — час» */
+.rouen-bg .stone-banner-quote {
+    background: linear-gradient(135deg, #23334a 0%, #3a3147 100%);
+    border-top-color: #c896a3;
+    border-bottom-color: #82a9d1;
+}
+
+.rouen-bg .stone-banner-quote em {
+    color: #f3d2b3;
+}
+
+/* Висока стрілчаста готична арка на головному фото */
+.rouen-bg .arch-frame {
+    background: linear-gradient(145deg, #9db2cc 0%, #5e6a82 100%);
+    border-radius: 260px 260px 6px 6px;
+    box-shadow:
+        0 20px 45px rgba(10, 15, 28, 0.6),
+        inset 0 0 0 3px #e8edf5;
+}
+
+.rouen-bg .arch-frame .spotlight-image {
+    border-radius: 248px 248px 3px 3px;
+}
+
+/* Фінальний пергамент (Моріс Равель — Павана) */
+.rouen-bg .parchment-score-box {
+    background: linear-gradient(160deg, #f3f1f5 0%, #e3dde6 100%);
+    color: #292533;
+    border-color: #aba3b8;
+    box-shadow:
+        0 16px 35px rgba(0, 0, 0, 0.4),
+        inset 0 0 40px rgba(106, 98, 130, 0.14);
+}
+
+.rouen-bg .archival-stamp {
+    color: #4e5f80;
+    border-color: rgba(78, 95, 128, 0.45);
+}
+
+.rouen-bg .gold-highlight {
+    background: rgba(93, 130, 171, 0.18);
+    border-bottom-color: #5d82ab;
+    color: #243852;
+}
+
+.rouen-bg .cathedral-pair-list li::before {
+    color: #5d82ab;
+}
+
+/* Плеєр у пастельно-вечірній палітрі */
+.rouen-bg .arch-player {
+    background: linear-gradient(180deg, rgba(34, 48, 71, 0.96), rgba(20, 27, 42, 0.98));
+    border-color: rgba(140, 174, 212, 0.45);
+    border-top-color: #c896a3;
+}
+
+.rouen-bg .colonnade-bars span {
+    background: linear-gradient(180deg, #f0c9b7 0%, #6d95c2 100%);
+}
+
+@media (max-width: 768px) {
+    .rouen-bg .rouen-palette-grid .style-brick.brick-wide {
+        max-width: 100%;
+    }
+}
+
+
 
 
 
